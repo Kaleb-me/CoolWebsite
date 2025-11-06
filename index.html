@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>🔥 Kaleb - About Me🔥</title>
+    </head>
+
+    <style>
+    body {
+        animation: coloring 5s linear infinite;
+        font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+    }
+    .spin {
+        animation: rotate 2s linear infinite;
+    }
+
+    @keyframes rotate {
+        from { transform: rotate(0deg); }
+        to {transform: rotate(360deg); }
+    }
+
+    @keyframes coloring {
+        0% {background-color: blue;}
+        25% {background-color: coral;}
+        50% {background-color: rgb(135, 0, 110);}
+        75% {background-color: rgb(0, 255, 89);}
+        100% {background-color: blue;}
+    }
+    </style>
+
+    <body>
+        <img id="camel" src="https://images.vexels.com/media/users/3/184684/isolated/preview/9040de7b338432df1ce7073f84510369-camel-animal-illustration.png" style="width: 10em; float: right; margin: 1em;"/>
+
+        <script> 
+            const camel = document.getElementById("camel");
+
+            camel.addEventListener('mouseenter', () => {
+                camel.classList.add("spin");
+            });
+            camel.addEventListener('mouseleave', () => {
+                camel.classList.remove("spin");
+            });
+        </script>
+
+        <h1><script>
+        document.write((new Date().getHours() < 12) ? "Good morning!" : "Good afternoon!")
+        </script></h1>
+        <p>Hi, my name is Kaleb. I'm from Nevada, and I like technology cause it's cool.
+            My favorite animal is a camel, cause they're super funky looking.</p>
+        <h2>Lamest Claim to Fame</h2>
+        <p>In high school I participated in <a href="https://www.skillsusa.org/">SkillsUSA</a> and went to the statewide competition.
+            I won 1st place in the state competition for manual machining.
+            there were only two competitors.</p>
+        <h2>My Hottest Take</h2>
+        <p>My <em>hot take</em> is that if a public restroom only accomodates one person, 
+            the men/women signs aren't as applicable. Think about it.
+            If only one person is in the bathroom at a time, does it really matter
+            if a guy goes into the "womens" bathroom? Or that a woman goes into the "mens" bathroom? 
+            If there's no other men or women in the bathroom, it doesn't really matter. 
+            The only exception is if there's a line to the bathroom(s).
+            In this situation, the men and women signs become relevant as the regulate bathroom use and encourage equality and fairness.</p>
+
+    </body>
+</html>
